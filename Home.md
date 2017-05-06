@@ -12,7 +12,11 @@ i. Open command prompt as administrator and create a system environment variable
 where Path\To\Your\OpenCV\Directory is the absolute path of the location of your extracted OpenCV directory. For example, if you saved in your Documents folder, the command will be:  
     setx -m OPENCV_DIR="C:\Users\Username\Documents\opencv"   
 ii. Create an environment variable for the Armadillo directory you extracted in step 1.iii and set it to ARMADILLO_ROOT    
-i.e setx -m ARMADILLO_ROOT="Path\To\Your\Armadillo\Folder"    
+i.e setx -m ARMADILLO_ROOT="Path\To\Your\Armadillo\Folder"        
+iv. Add the OpenCV dll's to your system path by right clicking your windows icon,    
+ then click "System" > "Advanced System Settings" > "Environment Variables".    
+Edit the Path variable by adding: %OPENCV_DIR%\bin    
+
 
 ## **3. Including headers and libraries to your Visual Studio Project**
 i. In  Visual Studio, got to Project > Properties > Configuration Properties > VC++ Directories and under Library Directories    
